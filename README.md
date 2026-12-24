@@ -34,7 +34,7 @@ Software i created or helped create for practical use.
 | Project | Description | Stack |
 |:--------|:------------|:------|
 | [C-Data-Structures](https://github.com/CatNamedSpots/C-Data-Structures) | A modular C library for data structures, algorithms and memory management. A self learning project alongside a real practical C libary. | `C,CMake` |
-
+| [Price-Oracle](https://github.com/maciejL03/price-oracle) | Self-hosted CS2 marketplace monitoring and price-comparison application | `Python` |
 ---
 
 ### `~/projects/from-scratch`
