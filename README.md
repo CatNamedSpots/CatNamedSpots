@@ -18,7 +18,7 @@ I have a particular interest in learning C and working directly with the operati
 taking things apart and exploring how they work at that low level.
 
 My interests also extend to all forms of software engineering including fullstack development,
-cybersecurity and ensuring good development workflow with AI.
+desktop applications, server infrastructure, mathematics, cybersecurity and ensuring good development workflow with AI.
 
 ### `~/technologies`
 
@@ -80,17 +80,7 @@ A document indexing and information retrieval engine.
 <img src="https://img.shields.io/badge/Status-Planned-8B949E?style=flat-square&labelColor=161B22" />
 
 </td>
-<td width="50%" valign="top">
 
-#### C-Threads
-
-An experimental native Linux threading runtime.
-
-`C17` 
-
-<img src="https://img.shields.io/badge/Status-Planned-8B949E?style=flat-square&labelColor=161B22" />
-
-</td>
 </tr>
 </table>
 
